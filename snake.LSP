@@ -1,6 +1,6 @@
 ;SNAKE game
 ;https://github.com/wyattlaundry/Snake-AutoCAD-VisualLISP
-;slightly modified for www.cadforum.cz
+;slightly modified for www.cads.cz
 
 (setq col 20 row 20)
 (setq size 2)
@@ -213,7 +213,7 @@
 ;;                                                            ;;
 ;;  Removes the item at the nth index in a supplied list      ;;
 ;;------------------------------------------------------------;;
-;;  Author: Lee Mac, Copyright © 2011 - www.lee-mac.com       ;;
+;;  Author: Lee Mac, Copyright Â© 2011 - www.lee-mac.com       ;;
 ;;------------------------------------------------------------;;
 ;;  Arguments:                                                ;;
 ;;  n - index of item to remove (zero based)                  ;;
